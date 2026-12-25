@@ -3,7 +3,7 @@
 - **Student Name:** Yousef Roshdy Yousef Yousef
 - **University ID:** 202310741
 - **Course:** Database Programming (2025/2026 Second Semester)
-- **Instructor:** Dr. ??
+- **Instructor:** Dr. Radwan
 - **DBMS:** Oracle Database (SQL & PL/SQL)
 
 ---
